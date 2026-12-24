@@ -200,7 +200,7 @@ JSON;
             ->getMock();
         $client->expects(self::atLeastOnce())
             ->method('request')
-            ->with('GET', '/api/v1/messages')
+            ->with('GET', '/api/v1/messages?limit=1000000')
             ->willThrowException(new \Exception('Test exception'));
 
         $this->mailpit->setClient($client);
@@ -503,7 +503,7 @@ JSON;
             ->willReturnCallback(
                 function (string $method, string $url) use ($allMessagesResponse, $singleMessageResponse, $singleHeaderResponse): ResponseInterface {
                     switch ($url) {
-                        case '/api/v1/messages':
+                        case '/api/v1/messages?limit=1000000':
                             return $allMessagesResponse;
                         case '/api/v1/message/fc5666d2-b7f2-4c53-a213-75029127887a':
                             return $singleMessageResponse;
