@@ -413,6 +413,29 @@ JSON;
         );
     }
 
+    public function testGrabMissingHeaderFromOpenedEmail(): void
+    {
+        $this->mailpit->setClient($this->buildClient());
+        $this->mailpit->fetchEmails();
+        $this->mailpit->openNextUnreadEmail();
+
+        self::assertSame([], $this->mailpit->grabHeaderFromOpenedEmail('X-Missing'));
+    }
+
+    public function testGetEmailPriority(): void
+    {
+        $email = (object)['headers' => (object)['X-Priority' => ['high']]];
+
+        self::assertSame('high', $this->mailpit->getEmailPriority($email));
+    }
+
+    public function testGetEmailPriorityWithoutHeader(): void
+    {
+        $email = (object)['headers' => (object)[]];
+
+        self::assertSame('', $this->mailpit->getEmailPriority($email));
+    }
+
     protected function setUp(): void
     {
         parent::setUp();
@@ -433,6 +456,11 @@ JSON;
             public function setClient(ClientInterface $mailpit): void
             {
                 $this->mailpit = $mailpit;
+            }
+
+            public function getEmailPriority($email): string
+            {
+                return parent::getEmailPriority($email);
             }
 
             public function getCurrentInbox(): array
