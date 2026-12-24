@@ -570,12 +570,12 @@ trait TestsEmails
     }
 
     /**
-     * Return specific header from currently opened email
+     * Return values of specific header from currently opened email, empty array if the header is missing
      */
     public function grabHeaderFromOpenedEmail(string $header): array
     {
         $email = $this->getOpenedEmail();
-        return $this->getHeader($email, $header);
+        return $this->getHeader($email, $header) ?? [];
     }
 
     /**

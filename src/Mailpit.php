@@ -461,7 +461,7 @@ class Mailpit extends Module
     /**
      * Get Email Priority.
      *
-     * Returns the priority of the email
+     * Returns the priority of the email, empty string if the header is missing
      *
      * @param mixed $email Email
      *
@@ -469,7 +469,7 @@ class Mailpit extends Module
      */
     protected function getEmailPriority($email): string
     {
-        return $this->getHeader($email, 'X-Priority');
+        return $this->getHeader($email, 'X-Priority')[0] ?? '';
     }
 
     /**
