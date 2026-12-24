@@ -91,7 +91,8 @@ class Mailpit extends Module
         $this->fetchedEmails = [];
 
         try {
-            $response = $this->mailpit->request('GET', '/api/v1/messages');
+            // Mailpit returns only 50 emails by default
+            $response = $this->mailpit->request('GET', '/api/v1/messages?limit=1000000');
             $this->fetchedEmails = json_decode($response->getBody(), false)->messages;
         } catch (Exception $e) {
             $this->fail('Exception: ' . $e->getMessage());
