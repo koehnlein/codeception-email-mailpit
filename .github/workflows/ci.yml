@@ -47,3 +47,7 @@ jobs:
 
       - name: "Run PHPUnit"
         run: "vendor/bin/phpunit"
+
+      - name: "Run PHPStan"
+        if: ${{ matrix.dependencies == 'highest' }}
+        run: "vendor/bin/phpstan analyse --no-progress --error-format=github"
