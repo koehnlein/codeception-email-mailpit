@@ -1,0 +1,781 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Binary operation "\." between non\-falsy\-string and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$Attachments on mixed\.$#'
+			identifier: property.nonObject
+			count: 9
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$Bcc on mixed\.$#'
+			identifier: property.nonObject
+			count: 4
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$Cc on mixed\.$#'
+			identifier: property.nonObject
+			count: 4
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$ContentType on mixed\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$Created on mixed\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$FileName on mixed\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$From on mixed\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$HTML on mixed\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$ID on mixed\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$ReplyTo on mixed\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$Size on mixed\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$Subject on mixed\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$Text on mixed\.$#'
+			identifier: property.nonObject
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$To on mixed\.$#'
+			identifier: property.nonObject
+			count: 4
+			path: src/Mailpit.php
+
+		-
+			message: '#^Cannot access property \$messages on mixed\.$#'
+			identifier: property.nonObject
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontHaveEmails\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontHaveUnreadEmails\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailBCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailHtmlBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailRecipients\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailReplyTo\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailSender\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailSubject\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailTextBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInEmailToField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailBCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailHtmlBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailRecipients\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailReplyTo\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailSender\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailSubject\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailTextBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:dontSeeInOpenedEmailToField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:getCurrentInbox\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:getEmailHtmlBody\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:getEmailPriority\(\) should return string but returns array\<string\>\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:getEmailSubject\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:getEmailTextBody\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:getHeader\(\) should return array\<string\>\|null but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:getUnreadInbox\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabContentTypeFromAttachment\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabContentTypeFromOpenedAttachment\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabFilenameFromAttachment\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabFilenameFromOpenedAttachment\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabHeaderFromOpenedEmail\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabHeaderFromOpenedEmail\(\) should return array but returns array\<string\>\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabHtmlBodyFromEmail\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabSizeFromAttachment\(\) should return int but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabSizeFromOpenedAttachment\(\) should return int but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:grabTextBodyFromEmail\(\) should return string but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:haveEmails\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:haveNumberOfEmails\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:haveNumberOfEmails\(\) has parameter \$expected with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:haveNumberOfUnreadEmails\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:haveNumberOfUnreadEmails\(\) has parameter \$expected with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:haveUnreadEmails\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailBCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailHtmlBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailRecipients\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailReplyTo\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailSender\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailSubject\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailTextBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInEmailToField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailBCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailCCField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailHtmlBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailRecipients\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailReplyTo\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailSender\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailSubject\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailTextBody\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:seeInOpenedEmailToField\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:setCurrentInbox\(\) has parameter \$inbox with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit\:\:sortEmails\(\) has parameter \$inbox with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$array of function array_shift expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$datetime of function strtotime expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$email of method Codeception\\Module\\Mailpit\:\:getHeader\(\) expects stdClass, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$haystack of method Codeception\\Module\\Mailpit\:\:findInNamesAndAddresses\(\) expects array\<stdClass\>, mixed given\.$#'
+			identifier: argument.type
+			count: 6
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$id of method Codeception\\Module\\Mailpit\:\:getFullEmail\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$namesAndAddresses of method Codeception\\Module\\Mailpit\:\:namesAndAddressesToString\(\) expects array\<stdClass\>, array\<int, mixed\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$namesAndAddresses of method Codeception\\Module\\Mailpit\:\:namesAndAddressesToString\(\) expects array\<stdClass\>, mixed given\.$#'
+			identifier: argument.type
+			count: 7
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#1 \$string of function trim expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#2 \$haystack of method Codeception\\Module\:\:assertCount\(\) expects Countable\|iterable, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#2 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Parameter \#3 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Part \$email\-\>ID \(mixed\) of encapsed string cannot be cast to string\.$#'
+			identifier: encapsedStringPart.nonString
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$config type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$currentInbox type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$fetchedEmails \(array\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$fetchedEmails type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$requiredFields type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$unreadInbox type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/Mailpit.php
+
+		-
+			message: '#^Call to an undefined method Codeception\\Module\\Mailpit&PHPUnit\\Framework\\MockObject\\MockObject\:\:getPropOpenedAttachment\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Call to an undefined method Codeception\\Module\\Mailpit&PHPUnit\\Framework\\MockObject\\MockObject\:\:getPropOpenedEmail\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Call to an undefined method Codeception\\Module\\Mailpit&PHPUnit\\Framework\\MockObject\\MockObject\:\:setClient\(\)\.$#'
+			identifier: method.notFound
+			count: 11
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Call to an undefined method Codeception\\Module\\Mailpit&PHPUnit\\Framework\\MockObject\\MockObject\:\:setOpenedEmail\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Call to an undefined method Codeception\\Module\\Mailpit&PHPUnit\\Framework\\MockObject\\MockObject\:\:setUnreadInbox\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Call to protected method getCurrentInbox\(\) of class Codeception\\Module\\Mailpit\.$#'
+			identifier: method.protected
+			count: 5
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Call to protected method getUnreadInbox\(\) of class Codeception\\Module\\Mailpit\.$#'
+			identifier: method.protected
+			count: 5
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Cannot access property \$messages on mixed\.$#'
+			identifier: property.nonObject
+			count: 6
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit@anonymous/tests/MailpitTest\.php\:432\:\:getCurrentInbox\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit@anonymous/tests/MailpitTest\.php\:432\:\:getPropOpenedAttachment\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit@anonymous/tests/MailpitTest\.php\:432\:\:getPropOpenedEmail\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit@anonymous/tests/MailpitTest\.php\:432\:\:getUnreadInbox\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit@anonymous/tests/MailpitTest\.php\:432\:\:setOpenedEmail\(\) has parameter \$openedEmail with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Mailpit@anonymous/tests/MailpitTest\.php\:432\:\:setUnreadInbox\(\) has parameter \$inbox with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:dataAccessInboxFor\(\) return type has no value type specified in iterable type iterable\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:dataAccessInboxForBcc\(\) return type has no value type specified in iterable type iterable\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:dataAccessInboxForCc\(\) return type has no value type specified in iterable type iterable\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:dataAccessInboxForTo\(\) return type has no value type specified in iterable type iterable\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:testAccessInboxFor\(\) has parameter \$expectedInbox with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:testAccessInboxForBcc\(\) has parameter \$expectedInbox with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:testAccessInboxForCc\(\) has parameter \$expectedInbox with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:testAccessInboxForTo\(\) has parameter \$expectedInbox with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Method Codeception\\Module\\Tests\\MailpitTest\:\:testGrabHeaderFromOpenedEmail\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Parameter \#1 \$content of method Http\\Factory\\Guzzle\\StreamFactory\:\:createStream\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 3
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Parameter \#1 \$json of function json_decode expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 9
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$mailpit \(GuzzleHttp\\Client\) does not accept GuzzleHttp\\ClientInterface\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Mailpit\:\:\$unreadInbox \(array\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Tests\\MailpitTest\:\:\$allMessagesJson has no type specified\.$#'
+			identifier: missingType.property
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Tests\\MailpitTest\:\:\$mailpit \(Codeception\\Module\\Mailpit&PHPUnit\\Framework\\MockObject\\MockObject\) does not accept Codeception\\Module\\Mailpit@anonymous/tests/MailpitTest\.php\:432\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Tests\\MailpitTest\:\:\$singleAttachmentJson has no type specified\.$#'
+			identifier: missingType.property
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Tests\\MailpitTest\:\:\$singleHeaderJson has no type specified\.$#'
+			identifier: missingType.property
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Tests\\MailpitTest\:\:\$singleMessageJson has no type specified\.$#'
+			identifier: missingType.property
+			count: 1
+			path: tests/MailpitTest.php
+
+		-
+			message: '#^Property Codeception\\Module\\Tests\\MailpitTest\:\:\$singleMessageWithoutAttachmentsJson has no type specified\.$#'
+			identifier: missingType.property
+			count: 1
+			path: tests/MailpitTest.php

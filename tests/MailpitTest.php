@@ -509,6 +509,8 @@ JSON;
                             return $singleMessageResponse;
                         case '/api/v1/message/fc5666d2-b7f2-4c53-a213-75029127887a/headers':
                             return $singleHeaderResponse;
+                        default:
+                            return $this->createStub(ResponseInterface::class);
                     }
                 }
             );
